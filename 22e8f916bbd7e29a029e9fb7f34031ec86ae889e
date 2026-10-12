@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae734278_aeac6953",
+        "filename": "vendor.prop",
+        "patchSetId": 2
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-10-12T09:42:11Z",
+      "side": 1,
+      "message": "Why are you moving these around? Make sure things are properly sorted.",
+      "range": {
+        "startLine": 148,
+        "startChar": 0,
+        "endLine": 150,
+        "endChar": 54
+      },
+      "revId": "22e8f916bbd7e29a029e9fb7f34031ec86ae889e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
