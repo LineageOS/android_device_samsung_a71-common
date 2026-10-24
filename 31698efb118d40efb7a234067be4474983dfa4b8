@@ -45,6 +45,30 @@
       },
       "revId": "31698efb118d40efb7a234067be4474983dfa4b8",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91c5c75c_68aef6eb",
+        "filename": "overlay-lineage/lineage-sdk/lineage/res/res/values/config.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 36296
+      },
+      "writtenOn": "2026-10-24T17:23:14Z",
+      "side": 0,
+      "message": "typo",
+      "parentUuid": "6b45cf13_8b4f205e",
+      "range": {
+        "startLine": 16,
+        "startChar": 8,
+        "endLine": 16,
+        "endChar": 37
+      },
+      "revId": "31698efb118d40efb7a234067be4474983dfa4b8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
